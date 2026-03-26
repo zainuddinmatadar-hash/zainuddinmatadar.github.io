@@ -1,0 +1,281 @@
+/* ===== CSS VARIABLES ===== */
+:root {
+    --primary-turquoise: #00B4CC;
+    --primary-cyan: #0099BB;
+    --light-turquoise: #E0F7F9;
+    --light-cyan: #D0F0F7;
+    --dark-turquoise: #007A8F;
+    --dark-cyan: #005F7F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #00D4FF;
+    background: #000000;
+    line-height: 1.6;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== NAVIGATION ===== */
+.navbar {
+    background: linear-gradient(135deg, var(--primary-turquoise) 0%, var(--primary-cyan) 100%);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.logo a:hover {
+    transform: translateX(-5px);
+}
+
+/* ===== PROJECT DETAIL SECTION ===== */
+.project-detail {
+    padding: 60px 0;
+    min-height: 100vh;
+}
+
+.project-header {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.project-hero {
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 3px solid #00FF88;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+}
+
+.project-title {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #00D4FF, #00FF88);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.project-tagline {
+    font-size: 1.3rem;
+    color: #00FF88;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ===== PROJECT CONTENT ===== */
+.project-content {
+    background: rgba(10, 20, 40, 0.7);
+    border: 2px solid #00B4CC;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0, 180, 204, 0.2);
+}
+
+.detail-section {
+    margin-bottom: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+.detail-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.detail-section h2 {
+    font-size: 2rem;
+    color: #00FF88;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.detail-section p {
+    font-size: 1.1rem;
+    color: #CCCCCC;
+    line-height: 1.8;
+}
+
+/* ===== TECH LIST ===== */
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.tech-item {
+    display: inline-block;
+    padding: 8px 18px;
+    background: rgba(0, 212, 255, 0.1);
+    border: 2px solid #00D4FF;
+    color: #00D4FF;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.tech-item:hover {
+    background: rgba(0, 255, 136, 0.1);
+    border-color: #00FF88;
+    color: #00FF88;
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+}
+
+/* ===== FEATURES LIST ===== */
+.features-list {
+    list-style: none;
+}
+
+.features-list li {
+    padding: 12px 0 12px 40px;
+    position: relative;
+    font-size: 1.05rem;
+    color: #CCCCCC;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.features-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #00FF88;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* ===== LINKS SECTION ===== */
+.links {
+    text-align: center;
+}
+
+.links-container {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.link-button {
+    display: inline-block;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: 2px solid;
+    letter-spacing: 1px;
+}
+
+.link-button.github {
+    color: #00D4FF;
+    border-color: #00D4FF;
+    background: transparent;
+}
+
+.link-button.github:hover {
+    background: rgba(0, 212, 255, 0.1);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+.link-button.demo {
+    color: white;
+    border-color: transparent;
+    background: linear-gradient(135deg, var(--primary-turquoise), var(--primary-cyan));
+}
+
+.link-button.demo:hover {
+    box-shadow: 0 0 30px rgba(0, 180, 204, 0.5);
+    transform: translateY(-3px);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: linear-gradient(135deg, var(--primary-turquoise) 0%, var(--primary-cyan) 100%);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .project-title {
+        font-size: 2rem;
+    }
+
+    .project-hero {
+        height: 300px;
+    }
+
+    .project-content {
+        padding: 25px;
+    }
+
+    .detail-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .links-container {
+        flex-direction: column;
+    }
+
+    .link-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-title {
+        font-size: 1.5rem;
+    }
+
+    .detail-section {
+        margin-bottom: 25px;
+        padding-bottom: 25px;
+    }
+}
